@@ -1,0 +1,1110 @@
+2025-10-01 06:23:47,116 - Knowledge - INFO - Redis support added with prefix knowledge:b9211wm:
+2025-10-01 06:23:47,453 - Knowledge - INFO - load persisted knowledge: begin
+2025-10-01 06:23:47,533 - Knowledge - INFO - load persisted knowledge: end
+2025-10-01 06:23:47,614 - Knowledge - INFO - load persisted docinfo: begin
+2025-10-01 06:23:47,694 - Knowledge - INFO - load persisted docinfo: end
+2025-10-01 06:23:47,806 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-10-01 06:23:47,876 - Knowledge - INFO - knowledge worker kw1 start
+2025-10-01 06:23:47,954 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts from ingest queue
+2025-10-01 06:23:47,877 - Knowledge - INFO - worker kw2 created with dedicated MongoDB connection (total: 2)
+2025-10-01 06:23:48,089 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:23:48,149 - Knowledge - INFO - knowledge worker kw2 start
+2025-10-01 06:23:48,150 - Knowledge - INFO - worker kw3 created with dedicated MongoDB connection (total: 3)
+2025-10-01 06:23:48,235 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:48,314 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx from ingest queue
+2025-10-01 06:23:48,411 - Knowledge - INFO - knowledge worker kw3 start
+2025-10-01 06:23:48,413 - Knowledge - INFO - worker kw4 created with dedicated MongoDB connection (total: 4)
+2025-10-01 06:23:48,483 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:48,605 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:23:48,645 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts from ingest queue
+2025-10-01 06:23:48,750 - Knowledge - INFO - knowledge worker kw4 start
+2025-10-01 06:23:48,751 - Knowledge - INFO - worker kw5 created with dedicated MongoDB connection (total: 5)
+2025-10-01 06:23:48,828 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:23:48,933 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:49,044 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:23:49,091 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts from ingest queue
+2025-10-01 06:23:49,163 - Knowledge - INFO - knowledge worker kw5 start
+2025-10-01 06:23:49,166 - Knowledge - INFO - worker kw6 created with dedicated MongoDB connection (total: 6)
+2025-10-01 06:23:49,309 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts to ingest queue
+2025-10-01 06:23:49,345 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:49,543 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:23:49,671 - Knowledge - INFO - knowledge worker kw6 start
+2025-10-01 06:23:49,673 - Knowledge - INFO - worker kw7 created with dedicated MongoDB connection (total: 7)
+2025-10-01 06:23:49,789 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:49,789 - Knowledge - INFO - worker kw5 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx from ingest queue
+2025-10-01 06:23:49,789 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx from ingest queue
+2025-10-01 06:23:49,880 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:23:49,994 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:50,097 - Knowledge - INFO - worker kw6 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx from ingest queue
+2025-10-01 06:23:50,167 - Knowledge - INFO - knowledge worker kw7 start
+2025-10-01 06:23:50,168 - Knowledge - INFO - worker kw8 created with dedicated MongoDB connection (total: 8)
+2025-10-01 06:23:50,247 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:50,367 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:23:50,440 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:23:50,563 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx to ingest queue
+2025-10-01 06:23:50,621 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:50,748 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:23:50,945 - Knowledge - INFO - knowledge worker kw8 start
+2025-10-01 06:23:50,946 - Knowledge - INFO - worker kw9 created with dedicated MongoDB connection (total: 9)
+2025-10-01 06:23:51,045 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:23:51,380 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx from ingest queue
+2025-10-01 06:23:51,381 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:51,382 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:51,382 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx from ingest queue
+2025-10-01 06:23:51,460 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:23:51,555 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:51,639 - Knowledge - INFO - worker kw8 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx from ingest queue
+2025-10-01 06:23:51,712 - Knowledge - INFO - knowledge worker kw9 start
+2025-10-01 06:23:51,714 - Knowledge - INFO - worker kw10 created with dedicated MongoDB connection (total: 10)
+2025-10-01 06:23:51,829 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts to ingest queue
+2025-10-01 06:23:51,888 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:23:51,958 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:52,039 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:53,008 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:23:52,373 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:52,478 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:23:52,633 - Knowledge - INFO - knowledge worker kw10 start
+2025-10-01 06:23:52,635 - Knowledge - INFO - worker kw11 created with dedicated MongoDB connection (total: 11)
+2025-10-01 06:23:52,748 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx from ingest queue
+2025-10-01 06:23:52,749 - Knowledge - INFO - worker kw9 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx from ingest queue
+2025-10-01 06:23:52,799 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts to ingest queue
+2025-10-01 06:23:52,898 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:23:52,174 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:23:53,176 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:23:53,490 - Knowledge - INFO - knowledge worker kw11 start
+2025-10-01 06:23:53,493 - Knowledge - INFO - worker kw12 created with dedicated MongoDB connection (total: 12)
+2025-10-01 06:23:53,609 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:23:53,701 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:23:53,761 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:53,807 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:53,808 - Knowledge - INFO - worker kw10 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx from ingest queue
+2025-10-01 06:23:53,808 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx from ingest queue
+2025-10-01 06:23:53,808 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx to ingest queue
+2025-10-01 06:23:54,188 - Knowledge - INFO - knowledge worker kw12 start
+2025-10-01 06:23:54,191 - Knowledge - INFO - worker kw13 created with dedicated MongoDB connection (total: 13)
+2025-10-01 06:23:54,490 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:54,600 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:54,699 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:23:54,775 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:23:54,889 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:54,942 - Knowledge - INFO - worker kw11 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx from ingest queue
+2025-10-01 06:23:54,942 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:54,943 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:54,943 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx from ingest queue
+2025-10-01 06:23:54,943 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx to ingest queue
+2025-10-01 06:23:55,016 - Knowledge - INFO - knowledge worker kw13 start
+2025-10-01 06:23:55,018 - Knowledge - INFO - worker kw14 created with dedicated MongoDB connection (total: 14)
+2025-10-01 06:23:55,106 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:23:55,188 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:23:55,391 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:55,514 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:23:55,598 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:56,470 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:23:55,813 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:23:55,852 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx to ingest queue
+2025-10-01 06:23:56,740 - Knowledge - INFO - worker kw12 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx from ingest queue
+2025-10-01 06:23:56,033 - Knowledge - INFO - worker kw15 created with dedicated MongoDB connection (total: 15)
+2025-10-01 06:23:56,289 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:23:55,668 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:56,031 - Knowledge - INFO - knowledge worker kw14 start
+2025-10-01 06:23:56,741 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:56,741 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:56,742 - Knowledge - INFO - worker kw5 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx from ingest queue
+2025-10-01 06:23:56,871 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:56,883 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:23:56,897 - Knowledge - INFO - knowledge worker kw15 start
+2025-10-01 06:23:56,898 - Knowledge - INFO - worker kw16 created with dedicated MongoDB connection (total: 16)
+2025-10-01 06:23:56,927 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:56,928 - Knowledge - INFO - worker kw6 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx from ingest queue
+2025-10-01 06:23:56,928 - Knowledge - INFO - worker kw13 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx from ingest queue
+2025-10-01 06:23:56,928 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx to ingest queue
+2025-10-01 06:23:57,112 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:23:57,259 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:57,347 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:57,496 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:23:57,579 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:57,793 - Knowledge - INFO - knowledge worker kw16 start
+2025-10-01 06:23:57,794 - Knowledge - INFO - worker kw17 created with dedicated MongoDB connection (total: 17)
+2025-10-01 06:23:57,862 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:23:57,987 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:23:58,085 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:23:58,185 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx to ingest queue
+2025-10-01 06:23:58,408 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:23:58,521 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:23:58,694 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:23:58,855 - Knowledge - INFO - knowledge worker kw17 start
+2025-10-01 06:23:58,857 - Knowledge - INFO - worker kw18 created with dedicated MongoDB connection (total: 18)
+2025-10-01 06:23:58,936 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:23:59,178 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx to ingest queue
+2025-10-01 06:23:59,565 - Knowledge - INFO - knowledge worker kw18 start
+2025-10-01 06:23:59,566 - Knowledge - INFO - worker kw19 created with dedicated MongoDB connection (total: 19)
+2025-10-01 06:23:59,775 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx from ingest queue
+2025-10-01 06:23:59,776 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:23:59,776 - Knowledge - INFO - worker kw15 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx from ingest queue
+2025-10-01 06:23:59,776 - Knowledge - INFO - worker kw8 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx from ingest queue
+2025-10-01 06:23:59,827 - Knowledge - INFO - worker kw16 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx from ingest queue
+2025-10-01 06:23:59,827 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx to ingest queue
+2025-10-01 06:23:59,918 - Knowledge - INFO - knowledge worker kw19 start
+2025-10-01 06:23:59,920 - Knowledge - INFO - worker kw20 created with dedicated MongoDB connection (total: 20)
+2025-10-01 06:24:00,036 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:24:00,079 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:00,858 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:24:00,309 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:24:00,410 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:24:00,493 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:00,493 - Knowledge - INFO - worker kw9 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx from ingest queue
+2025-10-01 06:24:00,597 - Knowledge - INFO - worker kw17 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx from ingest queue
+2025-10-01 06:24:00,642 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx from ingest queue
+2025-10-01 06:24:00,642 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx to ingest queue
+2025-10-01 06:24:00,691 - Knowledge - INFO - knowledge worker kw20 start
+2025-10-01 06:24:00,692 - Knowledge - WARNING - High connection count: 21 connections active
+2025-10-01 06:24:00,209 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:24:01,212 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:01,314 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:24:01,411 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:24:01,489 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:24:01,533 - Knowledge - INFO - worker kw18 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx from ingest queue
+2025-10-01 06:24:01,534 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:01,535 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx from ingest queue
+2025-10-01 06:24:01,584 - Knowledge - INFO - worker kw19 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx from ingest queue
+2025-10-01 06:24:01,584 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx to ingest queue
+2025-10-01 06:24:01,684 - Knowledge - INFO - worker kw21 created with dedicated MongoDB connection (total: 21)
+2025-10-01 06:24:01,825 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:24:02,212 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:24:02,258 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:02,410 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:02,489 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:24:02,514 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:02,514 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx to ingest queue
+2025-10-01 06:24:02,605 - Knowledge - INFO - knowledge worker kw21 start
+2025-10-01 06:24:02,608 - Knowledge - WARNING - High connection count: 22 connections active
+2025-10-01 06:24:02,886 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:03,199 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:03,292 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:03,352 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:03,352 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:03,353 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx from ingest queue
+2025-10-01 06:24:03,353 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx to ingest queue
+2025-10-01 06:24:03,465 - Knowledge - INFO - worker kw22 created with dedicated MongoDB connection (total: 22)
+2025-10-01 06:24:03,669 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:24:03,762 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:04,439 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:24:03,964 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:04,096 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:24:04,147 - Knowledge - INFO - worker kw20 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx from ingest queue
+2025-10-01 06:24:04,148 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:04,148 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:04,148 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:04,148 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:04,148 - Knowledge - INFO - worker kw11 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx from ingest queue
+2025-10-01 06:24:04,204 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:04,204 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:05,472 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:04,204 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx to ingest queue
+2025-10-01 06:24:04,228 - Knowledge - INFO - knowledge worker kw22 start
+2025-10-01 06:24:04,229 - Knowledge - WARNING - High connection count: 23 connections active
+2025-10-01 06:24:03,842 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:04,622 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:24:04,824 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:24:04,876 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:06,140 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:24:05,086 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:05,187 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:05,341 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:24:05,380 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:04,204 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx from ingest queue
+2025-10-01 06:24:05,573 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:24:05,643 - Knowledge - INFO - worker kw21 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx from ingest queue
+2025-10-01 06:24:05,693 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:05,693 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx to ingest queue
+2025-10-01 06:24:05,805 - Knowledge - INFO - worker kw23 created with dedicated MongoDB connection (total: 23)
+2025-10-01 06:24:05,887 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:24:04,984 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:07,283 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:24:06,404 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:24:06,577 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:06,687 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:24:06,860 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:24:06,912 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:07,011 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx to ingest queue
+2025-10-01 06:24:07,084 - Knowledge - INFO - knowledge worker kw23 start
+2025-10-01 06:24:07,085 - Knowledge - WARNING - High connection count: 24 connections active
+2025-10-01 06:24:06,311 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:24:07,809 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:24:07,990 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:07,991 - Knowledge - INFO - worker kw12 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx from ingest queue
+2025-10-01 06:24:07,991 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx from ingest queue
+2025-10-01 06:24:07,991 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx to ingest queue
+2025-10-01 06:24:08,062 - Knowledge - INFO - worker kw24 created with dedicated MongoDB connection (total: 24)
+2025-10-01 06:24:08,306 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:08,410 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:24:08,501 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:08,595 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:08,637 - Knowledge - INFO - knowledge worker kw24 start
+2025-10-01 06:24:08,640 - Knowledge - WARNING - High connection count: 25 connections active
+2025-10-01 06:24:08,641 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:08,690 - Knowledge - INFO - worker kw13 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx from ingest queue
+2025-10-01 06:24:08,723 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:24:08,835 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx to ingest queue
+2025-10-01 06:24:08,954 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:09,154 - Knowledge - INFO - worker kw25 created with dedicated MongoDB connection (total: 25)
+2025-10-01 06:24:09,268 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:09,371 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:24:09,523 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx from ingest queue
+2025-10-01 06:24:09,525 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx to ingest queue
+2025-10-01 06:24:09,596 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:24:09,678 - Knowledge - INFO - knowledge worker kw25 start
+2025-10-01 06:24:09,679 - Knowledge - WARNING - High connection count: 26 connections active
+2025-10-01 06:24:09,774 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:24:09,955 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx
+2025-10-01 06:24:10,007 - Knowledge - INFO - worker kw23 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx from ingest queue
+2025-10-01 06:24:10,009 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx to ingest queue
+2025-10-01 06:24:10,265 - Knowledge - INFO - worker kw26 created with dedicated MongoDB connection (total: 26)
+2025-10-01 06:24:10,610 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:24:10,623 - Knowledge - INFO - worker kw22 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx from ingest queue
+2025-10-01 06:24:10,716 - Knowledge - INFO - worker kw6 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx from ingest queue
+2025-10-01 06:24:10,716 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx to ingest queue
+2025-10-01 06:24:10,719 - Knowledge - INFO - knowledge worker kw26 start
+2025-10-01 06:24:10,722 - Knowledge - WARNING - High connection count: 27 connections active
+2025-10-01 06:24:10,947 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:24:11,016 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:24:11,128 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx to ingest queue
+2025-10-01 06:24:11,226 - Knowledge - INFO - worker kw27 created with dedicated MongoDB connection (total: 27)
+2025-10-01 06:24:11,490 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx to ingest queue
+2025-10-01 06:24:11,600 - Knowledge - INFO - knowledge worker kw27 start
+2025-10-01 06:24:11,602 - Knowledge - WARNING - High connection count: 28 connections active
+2025-10-01 06:24:11,706 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx to ingest queue
+2025-10-01 06:24:11,875 - Knowledge - INFO - worker kw28 created with dedicated MongoDB connection (total: 28)
+2025-10-01 06:24:11,965 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:11,966 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:11,966 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:12,015 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx to ingest queue
+2025-10-01 06:24:12,042 - Knowledge - INFO - knowledge worker kw28 start
+2025-10-01 06:24:12,044 - Knowledge - WARNING - High connection count: 29 connections active
+2025-10-01 06:24:12,608 - Knowledge - INFO - worker kw29 created with dedicated MongoDB connection (total: 29)
+2025-10-01 06:24:12,224 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:12,336 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:12,419 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:12,419 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:13,016 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:12,516 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:12,516 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx to ingest queue
+2025-10-01 06:24:12,143 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:12,684 - Knowledge - INFO - knowledge worker kw29 start
+2025-10-01 06:24:12,686 - Knowledge - WARNING - High connection count: 30 connections active
+2025-10-01 06:24:12,775 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:24:12,856 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:12,935 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:12,420 - Knowledge - INFO - worker kw5 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx from ingest queue
+2025-10-01 06:24:13,109 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:24:13,179 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:13,259 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx to ingest queue
+2025-10-01 06:24:13,328 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:24:13,502 - Knowledge - INFO - worker kw30 created with dedicated MongoDB connection (total: 30)
+2025-10-01 06:24:13,755 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:24:13,862 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:24:13,996 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx
+2025-10-01 06:24:14,100 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx to ingest queue
+2025-10-01 06:24:14,282 - Knowledge - INFO - knowledge worker kw30 start
+2025-10-01 06:24:14,667 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx to ingest queue
+2025-10-01 06:24:14,847 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:14,848 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx to ingest queue
+2025-10-01 06:24:15,029 - Knowledge - INFO - worker kw9 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx from ingest queue
+2025-10-01 06:24:14,946 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:15,030 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:15,031 - Knowledge - INFO - worker kw19 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx from ingest queue
+2025-10-01 06:24:15,032 - Knowledge - INFO - worker kw27 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx from ingest queue
+2025-10-01 06:24:15,034 - Knowledge - INFO - worker kw8 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx from ingest queue
+2025-10-01 06:24:15,036 - Knowledge - INFO - worker kw10 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx from ingest queue
+2025-10-01 06:24:15,036 - Knowledge - INFO - worker kw25 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx from ingest queue
+2025-10-01 06:24:15,036 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx to ingest queue
+2025-10-01 06:24:15,193 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:24:15,265 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:24:15,366 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:15,466 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:24:15,536 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:24:15,642 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:24:15,716 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:24:15,801 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:15,853 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx from ingest queue
+2025-10-01 06:24:15,854 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx from ingest queue
+2025-10-01 06:24:15,855 - Knowledge - INFO - worker kw29 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx from ingest queue
+2025-10-01 06:24:15,990 - Knowledge - INFO - worker kw17 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx from ingest queue
+2025-10-01 06:24:16,033 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:16,081 - Knowledge - INFO - worker kw18 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw30 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw15 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw24 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts from ingest queue
+2025-10-01 06:24:16,082 - Knowledge - INFO - worker kw11 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts from ingest queue
+2025-10-01 06:24:16,083 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx to ingest queue
+2025-10-01 06:24:16,111 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:24:16,724 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:24:16,819 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:24:16,906 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:24:16,986 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:24:17,049 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:18,380 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:24:17,229 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:24:17,343 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:24:17,391 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:17,522 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:24:17,585 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:24:17,668 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:24:17,777 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:24:17,833 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:17,884 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx to ingest queue
+2025-10-01 06:24:17,155 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:24:18,723 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:24:19,191 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:19,290 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx to ingest queue
+2025-10-01 06:24:19,533 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:24:19,657 - Knowledge - INFO - worker kw16 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts from ingest queue
+2025-10-01 06:24:19,657 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx to ingest queue
+2025-10-01 06:24:19,818 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:24:19,909 - Knowledge - INFO - worker kw26 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json from ingest queue
+2025-10-01 06:24:19,909 - Knowledge - INFO - worker kw20 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml from ingest queue
+2025-10-01 06:24:19,912 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx to ingest queue
+2025-10-01 06:24:20,165 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:24:20,282 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:24:20,339 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json from ingest queue
+2025-10-01 06:24:20,341 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:20,341 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:20,341 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:20,341 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx to ingest queue
+2025-10-01 06:24:20,628 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:24:20,679 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:20,771 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:20,853 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:21,025 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,025 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,025 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,025 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,071 - Knowledge - INFO - worker kw13 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md from ingest queue
+2025-10-01 06:24:21,071 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:21,072 - Knowledge - INFO - worker kw12 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json from ingest queue
+2025-10-01 06:24:21,072 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx to ingest queue
+2025-10-01 06:24:21,128 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:24:21,210 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:24:21,310 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:21,398 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:21,465 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:23,010 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:24:21,657 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:21,742 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:21,814 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:21,900 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:23,494 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:24:22,123 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:22,201 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:22,340 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:24:22,391 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:22,487 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:24:22,563 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts from ingest queue
+2025-10-01 06:24:22,564 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:22,565 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:22,565 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md from ingest queue
+2025-10-01 06:24:22,565 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:22,565 - Knowledge - INFO - worker kw21 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs from ingest queue
+2025-10-01 06:24:22,565 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:24,598 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:22,899 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:24:21,552 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:23,231 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:24:23,312 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:24:23,420 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:24:22,016 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:23,678 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:24:23,761 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:24:23,930 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:24:24,125 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:24:24,143 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:25,579 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:24:24,365 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:24:24,416 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:24,548 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:24:22,565 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx to ingest queue
+2025-10-01 06:24:24,675 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:24:24,860 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:24:25,165 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:24:24,245 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:25,857 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:24:26,142 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,615 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:26,142 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,402 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:24:26,418 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,418 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,142 - Knowledge - INFO - worker kw23 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts from ingest queue
+2025-10-01 06:24:26,697 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:24:26,744 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,790 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,791 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:26,791 - Knowledge - INFO - worker kw5 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx from ingest queue
+2025-10-01 06:24:26,791 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx to ingest queue
+2025-10-01 06:24:26,804 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,005 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,077 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,172 - Knowledge - INFO - Thread kw23 - File use-toast.ts - Remaining files in queue: 39
+2025-10-01 06:24:27,351 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,451 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,522 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:27,603 - Knowledge - INFO - Thread kw5 - File use-mobile.tsx - Remaining files in queue: 39
+2025-10-01 06:24:27,694 - Knowledge - INFO - worker kw6 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts from ingest queue
+2025-10-01 06:24:27,695 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx to ingest queue
+2025-10-01 06:24:27,768 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:24:27,849 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:24:27,918 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:24:28,009 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:24:28,099 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:24:28,201 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:24:28,285 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:24:28,365 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:24:28,468 - Knowledge - INFO - Thread kw6 - File dev.ts - Remaining files in queue: 39
+2025-10-01 06:24:28,593 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx to ingest queue
+2025-10-01 06:24:29,304 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:24:29,387 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx to ingest queue
+2025-10-01 06:24:29,510 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:24:29,658 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:24:29,661 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx to ingest queue
+2025-10-01 06:24:29,757 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:24:29,818 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts to ingest queue
+2025-10-01 06:24:30,043 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx to ingest queue
+2025-10-01 06:24:30,176 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx to ingest queue
+2025-10-01 06:24:30,257 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css to ingest queue
+2025-10-01 06:24:30,332 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx to ingest queue
+2025-10-01 06:24:30,426 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts to ingest queue
+2025-10-01 06:24:30,531 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts to ingest queue
+2025-10-01 06:24:30,631 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx to ingest queue
+2025-10-01 06:24:30,709 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx to ingest queue
+2025-10-01 06:24:30,965 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx to ingest queue
+2025-10-01 06:24:31,050 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx to ingest queue
+2025-10-01 06:24:31,146 - Knowledge - INFO - worker kw22 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts from ingest queue
+2025-10-01 06:24:31,150 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx to ingest queue
+2025-10-01 06:24:31,255 - Knowledge - INFO - Thread kw22 - File genkit.ts - Remaining files in queue: 53
+2025-10-01 06:24:31,404 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:24:31,426 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md to ingest queue
+2025-10-01 06:24:31,501 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:24:31,654 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:24:31,724 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:24:31,771 - Knowledge - INFO - worker kw27 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx from ingest queue
+2025-10-01 06:24:31,772 - Knowledge - INFO - worker kw25 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx from ingest queue
+2025-10-01 06:24:31,773 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:31,773 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx from ingest queue
+2025-10-01 06:24:31,774 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx from ingest queue
+2025-10-01 06:24:31,775 - Knowledge - INFO - worker kw30 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx from ingest queue
+2025-10-01 06:24:31,778 - Knowledge - INFO - worker kw11 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx from ingest queue
+2025-10-01 06:24:31,779 - Knowledge - INFO - worker kw19 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx from ingest queue
+2025-10-01 06:24:31,782 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json to ingest queue
+2025-10-01 06:24:31,925 - Knowledge - INFO - Thread kw27 - File animated-counter.tsx - Remaining files in queue: 48
+2025-10-01 06:24:32,036 - Knowledge - INFO - Thread kw25 - File testimonials.tsx - Remaining files in queue: 48
+2025-10-01 06:24:32,142 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:32,249 - Knowledge - INFO - Thread kw28 - File hero.tsx - Remaining files in queue: 48
+2025-10-01 06:24:33,110 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:24:32,446 - Knowledge - INFO - Thread kw30 - File slider.tsx - Remaining files in queue: 48
+2025-10-01 06:24:32,543 - Knowledge - INFO - Thread kw11 - File services-showcase.tsx - Remaining files in queue: 48
+2025-10-01 06:24:32,606 - Knowledge - INFO - Thread kw19 - File badge.tsx - Remaining files in queue: 48
+2025-10-01 06:24:32,718 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts to ingest queue
+2025-10-01 06:24:32,816 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:24:32,893 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:24:33,008 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/dev.ts
+2025-10-01 06:24:32,354 - Knowledge - INFO - Thread kw14 - File impact-stats.tsx - Remaining files in queue: 48
+2025-10-01 06:24:33,301 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:24:33,404 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:24:33,520 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:24:33,618 - Knowledge - INFO - worker kw9 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx from ingest queue
+2025-10-01 06:24:33,618 - Knowledge - INFO - worker kw10 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx from ingest queue
+2025-10-01 06:24:33,618 - Knowledge - INFO - worker kw29 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx from ingest queue
+2025-10-01 06:24:33,619 - Knowledge - INFO - worker kw13 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx from ingest queue
+2025-10-01 06:24:33,619 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md to ingest queue
+2025-10-01 06:24:33,955 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:24:34,066 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:24:34,396 - Knowledge - INFO - Thread kw9 - File home-services.tsx - Remaining files in queue: 46
+2025-10-01 06:24:34,486 - Knowledge - INFO - Thread kw10 - File popover.tsx - Remaining files in queue: 46
+2025-10-01 06:24:34,572 - Knowledge - INFO - Thread kw29 - File checkbox.tsx - Remaining files in queue: 46
+2025-10-01 06:24:34,662 - Knowledge - INFO - Thread kw13 - File toast.tsx - Remaining files in queue: 46
+2025-10-01 06:24:34,700 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:24:34,746 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json to ingest queue
+2025-10-01 06:24:34,876 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:24:35,049 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:24:35,118 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:24:35,231 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:24:35,313 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:24:35,446 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:24:35,494 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx from ingest queue
+2025-10-01 06:24:36,091 - Knowledge - INFO - Thread kw7 - File avatar.tsx - Remaining files in queue: 47
+2025-10-01 06:24:35,494 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json to ingest queue
+2025-10-01 06:24:36,186 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:24:36,307 - Knowledge - INFO - worker kw17 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx from ingest queue
+2025-10-01 06:24:36,307 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx from ingest queue
+2025-10-01 06:24:36,309 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx to ingest queue
+2025-10-01 06:24:36,454 - Knowledge - INFO - Thread kw17 - File alert-dialog.tsx - Remaining files in queue: 46
+2025-10-01 06:24:36,534 - Knowledge - INFO - Thread kw2 - File tooltip.tsx - Remaining files in queue: 46
+2025-10-01 06:24:36,623 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:36,624 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx from ingest queue
+2025-10-01 06:24:36,624 - Knowledge - INFO - worker kw16 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx from ingest queue
+2025-10-01 06:24:36,692 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs to ingest queue
+2025-10-01 06:24:36,729 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:24:36,811 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:24:36,902 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:36,971 - Knowledge - INFO - Thread kw4 - File skeleton.tsx - Remaining files in queue: 45
+2025-10-01 06:24:37,049 - Knowledge - INFO - Thread kw16 - File alert.tsx - Remaining files in queue: 45
+2025-10-01 06:24:37,560 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:37,254 - Knowledge - INFO - worker kw15 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx from ingest queue
+2025-10-01 06:24:37,254 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:37,254 - Knowledge - INFO - worker kw18 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx from ingest queue
+2025-10-01 06:24:37,254 - Knowledge - INFO - worker kw26 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx from ingest queue
+2025-10-01 06:24:37,314 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json to ingest queue
+2025-10-01 06:24:37,405 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/ai/genkit.ts
+2025-10-01 06:24:37,488 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:37,254 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx from ingest queue
+2025-10-01 06:24:37,707 - Knowledge - INFO - Thread kw15 - File scroll-area.tsx - Remaining files in queue: 42
+2025-10-01 06:24:37,808 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:37,873 - Knowledge - INFO - Thread kw18 - File sheet.tsx - Remaining files in queue: 42
+2025-10-01 06:24:37,952 - Knowledge - INFO - Thread kw26 - File dialog.tsx - Remaining files in queue: 42
+2025-10-01 06:24:38,033 - Knowledge - INFO - worker kw21 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx from ingest queue
+2025-10-01 06:24:38,034 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:38,035 - Knowledge - INFO - worker kw6 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx from ingest queue
+2025-10-01 06:24:38,036 - Knowledge - INFO - worker kw8 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx from ingest queue
+2025-10-01 06:24:38,038 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml to ingest queue
+2025-10-01 06:24:38,273 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:38,336 - Knowledge - INFO - Thread kw1 - File dropdown-menu.tsx - Remaining files in queue: 40
+2025-10-01 06:24:38,428 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:24:38,507 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-mobile.tsx
+2025-10-01 06:24:38,582 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:24:38,668 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:24:38,737 - Knowledge - INFO - Thread kw21 - File radio-group.tsx - Remaining files in queue: 40
+2025-10-01 06:24:38,811 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:38,872 - Knowledge - INFO - Thread kw6 - File button.tsx - Remaining files in queue: 40
+2025-10-01 06:24:38,994 - Knowledge - INFO - Thread kw8 - File label.tsx - Remaining files in queue: 40
+2025-10-01 06:24:39,105 - Knowledge - INFO - worker kw24 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx from ingest queue
+2025-10-01 06:24:39,106 - Knowledge - INFO - adding /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts to ingest queue
+2025-10-01 06:24:39,176 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:39,261 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:24:39,681 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:24:39,765 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/hooks/use-toast.ts
+2025-10-01 06:24:39,848 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:24:39,915 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:24:39,976 - Knowledge - INFO - Thread kw24 - File input.tsx - Remaining files in queue: 40
+2025-10-01 06:24:40,091 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:24:40,153 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:40,189 - Knowledge - INFO - worker kw12 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx from ingest queue
+2025-10-01 06:24:40,190 - Knowledge - INFO - worker kw20 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx from ingest queue
+2025-10-01 06:24:40,190 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx from ingest queue
+2025-10-01 06:24:40,666 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:24:40,679 - Knowledge - INFO - persist search terms embedding for src/hooks/use-mobile.tsx
+2025-10-01 06:24:40,769 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:24:40,910 - Knowledge - INFO - Thread kw12 - File form.tsx - Remaining files in queue: 38
+2025-10-01 06:24:40,987 - Knowledge - INFO - Thread kw20 - File table.tsx - Remaining files in queue: 38
+2025-10-01 06:24:41,054 - Knowledge - INFO - Thread kw3 - File progress.tsx - Remaining files in queue: 38
+2025-10-01 06:24:41,242 - Knowledge - INFO - worker kw22 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx from ingest queue
+2025-10-01 06:24:41,411 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:24:41,526 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:24:41,633 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:24:41,706 - Knowledge - INFO - Thread kw22 - File separator.tsx - Remaining files in queue: 37
+2025-10-01 06:24:41,794 - Knowledge - INFO - persist search terms embedding for src/hooks/use-toast.ts
+2025-10-01 06:24:42,069 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:24:42,181 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:42,182 - Knowledge - INFO - worker kw5 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx from ingest queue
+2025-10-01 06:24:42,182 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:42,182 - Knowledge - INFO - worker kw23 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx from ingest queue
+2025-10-01 06:24:42,353 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:42,435 - Knowledge - INFO - Thread kw5 - File select.tsx - Remaining files in queue: 35
+2025-10-01 06:24:42,502 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:24:42,521 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:43,069 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/hero.tsx
+2025-10-01 06:24:42,711 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/skeleton.tsx
+2025-10-01 06:24:42,800 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:24:43,011 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:24:42,587 - Knowledge - INFO - Thread kw23 - File carousel.tsx - Remaining files in queue: 35
+2025-10-01 06:24:43,507 - Knowledge - INFO - persist search terms embedding for src/components/homepage/hero.tsx
+2025-10-01 06:24:43,545 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:24:43,756 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:43,756 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx from ingest queue
+2025-10-01 06:24:43,757 - Knowledge - INFO - worker kw4 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx from ingest queue
+2025-10-01 06:24:43,824 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:43,900 - Knowledge - INFO - Thread kw28 - File card.tsx - Remaining files in queue: 33
+2025-10-01 06:24:43,966 - Knowledge - INFO - Thread kw4 - File tabs.tsx - Remaining files in queue: 33
+2025-10-01 06:24:43,975 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:24:44,051 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/testimonials.tsx
+2025-10-01 06:24:44,138 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:24:44,230 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:24:44,341 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:24:44,772 - Knowledge - INFO - persist search terms embedding for src/components/homepage/testimonials.tsx
+2025-10-01 06:24:44,849 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:44,850 - Knowledge - INFO - worker kw25 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx from ingest queue
+2025-10-01 06:24:44,920 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:45,014 - Knowledge - INFO - Thread kw25 - File sidebar.tsx - Remaining files in queue: 32
+2025-10-01 06:24:45,114 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/animated-counter.tsx
+2025-10-01 06:24:45,262 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx
+2025-10-01 06:24:45,803 - Knowledge - INFO - persist search terms embedding for src/components/homepage/animated-counter.tsx
+2025-10-01 06:24:45,883 - Knowledge - INFO - worker kw27 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx from ingest queue
+2025-10-01 06:24:45,956 - Knowledge - INFO - Thread kw27 - File collapsible.tsx - Remaining files in queue: 31
+2025-10-01 06:24:46,034 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:46,158 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:46,328 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:46,428 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:46,516 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:46,608 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:46,611 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:24:46,703 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/collapsible.tsx
+2025-10-01 06:24:46,834 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:24:47,004 - Knowledge - INFO - worker kw27 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx from ingest queue
+2025-10-01 06:24:47,005 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:47,124 - Knowledge - INFO - Thread kw27 - File textarea.tsx - Remaining files in queue: 30
+2025-10-01 06:24:47,204 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:47,320 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:24:47,434 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/badge.tsx
+2025-10-01 06:24:48,098 - Knowledge - INFO - persist search terms embedding for src/components/ui/badge.tsx
+2025-10-01 06:24:48,174 - Knowledge - INFO - worker kw19 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx from ingest queue
+2025-10-01 06:24:48,288 - Knowledge - INFO - Thread kw19 - File menubar.tsx - Remaining files in queue: 29
+2025-10-01 06:24:48,386 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:24:48,666 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:24:48,789 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:24:48,884 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:48,965 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:49,038 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/slider.tsx
+2025-10-01 06:24:49,891 - Knowledge - INFO - persist search terms embedding for src/components/ui/slider.tsx
+2025-10-01 06:24:49,978 - Knowledge - INFO - worker kw30 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx from ingest queue
+2025-10-01 06:24:50,096 - Knowledge - INFO - Thread kw30 - File chart.tsx - Remaining files in queue: 28
+2025-10-01 06:24:50,190 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:24:51,076 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:24:51,170 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:24:51,240 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:51,330 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:51,453 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/popover.tsx
+2025-10-01 06:24:52,342 - Knowledge - INFO - persist search terms embedding for src/components/ui/popover.tsx
+2025-10-01 06:24:52,473 - Knowledge - INFO - worker kw10 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx from ingest queue
+2025-10-01 06:24:52,571 - Knowledge - INFO - Thread kw10 - File toaster.tsx - Remaining files in queue: 27
+2025-10-01 06:24:52,664 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:24:52,910 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:24:53,117 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:24:53,192 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:24:53,205 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:53,391 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:24:53,396 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:53,533 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:53,641 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/services-showcase.tsx
+2025-10-01 06:24:53,761 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:54,014 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/home-services.tsx
+2025-10-01 06:24:54,144 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:24:54,256 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:24:54,288 - Knowledge - INFO - persist search terms embedding for src/components/homepage/services-showcase.tsx
+2025-10-01 06:24:54,821 - Knowledge - INFO - persist search terms embedding for src/components/homepage/home-services.tsx
+2025-10-01 06:24:54,918 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:54,920 - Knowledge - INFO - worker kw11 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx from ingest queue
+2025-10-01 06:24:54,920 - Knowledge - INFO - worker kw9 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx from ingest queue
+2025-10-01 06:24:55,215 - Knowledge - INFO - Thread kw9 - File logo.tsx - Remaining files in queue: 25
+2025-10-01 06:24:55,077 - Knowledge - INFO - Thread kw11 - File calendar.tsx - Remaining files in queue: 25
+2025-10-01 06:24:55,005 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:55,349 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:24:55,437 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:24:55,536 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/homepage/impact-stats.tsx
+2025-10-01 06:24:55,813 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:55,976 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:56,185 - Knowledge - INFO - persist search terms embedding for src/components/homepage/impact-stats.tsx
+2025-10-01 06:24:56,280 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:56,352 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:56,281 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx from ingest queue
+2025-10-01 06:24:56,541 - Knowledge - INFO - Thread kw14 - File page.tsx - Remaining files in queue: 24
+2025-10-01 06:24:56,426 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert.tsx
+2025-10-01 06:24:56,651 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:57,120 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:57,240 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:57,488 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:57,689 - Knowledge - INFO - persist search terms embedding for src/components/ui/alert.tsx
+2025-10-01 06:24:57,799 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:57,878 - Knowledge - INFO - worker kw16 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx from ingest queue
+2025-10-01 06:24:57,912 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:58,102 - Knowledge - INFO - Thread kw16 - File page.tsx - Remaining files in queue: 23
+2025-10-01 06:24:58,215 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/services/page.tsx
+2025-10-01 06:24:58,334 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:24:58,795 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:24:58,969 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts from ingest queue
+2025-10-01 06:24:59,016 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:24:59,123 - Knowledge - INFO - Thread kw14 - File utils.ts - Remaining files in queue: 22
+2025-10-01 06:24:59,223 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:24:59,311 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:24:59,446 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:24:59,553 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:24:59,678 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tooltip.tsx
+2025-10-01 06:24:59,798 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:25:00,156 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:25:00,530 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:25:00,635 - Knowledge - INFO - persist search terms embedding for src/components/ui/tooltip.tsx
+2025-10-01 06:25:00,692 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:25:00,751 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:00,765 - Knowledge - INFO - worker kw2 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx from ingest queue
+2025-10-01 06:25:00,847 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:00,941 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:01,057 - Knowledge - INFO - Thread kw2 - File page.tsx - Remaining files in queue: 21
+2025-10-01 06:25:01,138 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:01,239 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/utils.ts
+2025-10-01 06:25:01,374 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:25:01,477 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:25:01,525 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toast.tsx
+2025-10-01 06:25:01,963 - Knowledge - INFO - worker kw14 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx from ingest queue
+2025-10-01 06:25:02,077 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:25:02,138 - Knowledge - INFO - Thread kw14 - File page.tsx - Remaining files in queue: 20
+2025-10-01 06:25:02,452 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:25:02,897 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:25:03,056 - Knowledge - INFO - persist search terms embedding for src/components/ui/toast.tsx
+2025-10-01 06:25:03,103 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:25:03,170 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:03,180 - Knowledge - INFO - worker kw13 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css from ingest queue
+2025-10-01 06:25:03,483 - Knowledge - INFO - Thread kw13 - File globals.css - Remaining files in queue: 19
+2025-10-01 06:25:03,389 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:03,273 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:03,581 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:25:03,604 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:25:03,697 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/avatar.tsx
+2025-10-01 06:25:03,769 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:03,995 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:25:04,248 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/checkbox.tsx
+2025-10-01 06:25:04,279 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:25:04,738 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:25:04,852 - Knowledge - INFO - persist search terms embedding for src/components/ui/avatar.tsx
+2025-10-01 06:25:05,013 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:05,113 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:05,195 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/radio-group.tsx
+2025-10-01 06:25:05,397 - Knowledge - INFO - persist search terms embedding for src/components/ui/checkbox.tsx
+2025-10-01 06:25:05,480 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:05,570 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:05,652 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/alert-dialog.tsx
+2025-10-01 06:25:05,818 - Knowledge - INFO - persist search terms embedding for src/components/ui/radio-group.tsx
+2025-10-01 06:25:05,925 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:25:05,934 - Knowledge - INFO - worker kw29 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx from ingest queue
+2025-10-01 06:25:05,936 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts from ingest queue
+2025-10-01 06:25:05,939 - Knowledge - INFO - worker kw21 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts from ingest queue
+2025-10-01 06:25:06,066 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:25:06,117 - Knowledge - INFO - Thread kw29 - File layout.tsx - Remaining files in queue: 16
+2025-10-01 06:25:06,224 - Knowledge - INFO - Thread kw7 - File placeholder-images.ts - Remaining files in queue: 16
+2025-10-01 06:25:06,306 - Knowledge - INFO - persist search terms embedding for src/components/ui/alert-dialog.tsx
+2025-10-01 06:25:06,327 - Knowledge - INFO - Thread kw21 - File data.ts - Remaining files in queue: 16
+2025-10-01 06:25:06,565 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:25:06,702 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:25:06,826 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:06,833 - Knowledge - INFO - worker kw17 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx from ingest queue
+2025-10-01 06:25:06,903 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:25:07,149 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:25:07,183 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:25:07,242 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:07,332 - Knowledge - INFO - Thread kw17 - File page.tsx - Remaining files in queue: 15
+2025-10-01 06:25:07,572 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:25:07,639 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:25:07,733 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sheet.tsx
+2025-10-01 06:25:07,856 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:25:07,971 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:08,304 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:25:08,502 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:08,749 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/label.tsx
+2025-10-01 06:25:09,210 - Knowledge - INFO - persist search terms embedding for src/components/ui/sheet.tsx
+2025-10-01 06:25:09,319 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:09,405 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:09,497 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.ts
+2025-10-01 06:25:09,929 - Knowledge - INFO - persist search terms embedding for src/components/ui/label.tsx
+2025-10-01 06:25:10,013 - Knowledge - INFO - worker kw18 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx from ingest queue
+2025-10-01 06:25:10,105 - Knowledge - INFO - Thread kw18 - File accordion.tsx - Remaining files in queue: 14
+2025-10-01 06:25:10,204 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:25:10,294 - Knowledge - INFO - worker kw8 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx from ingest queue
+2025-10-01 06:25:10,392 - Knowledge - INFO - Thread kw8 - File switch.tsx - Remaining files in queue: 12
+2025-10-01 06:25:10,299 - Knowledge - INFO - worker kw7 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx from ingest queue
+2025-10-01 06:25:10,613 - Knowledge - INFO - Thread kw7 - File header.tsx - Remaining files in queue: 12
+2025-10-01 06:25:10,511 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:25:10,702 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:25:12,034 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:25:12,210 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:25:12,326 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:12,421 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:12,506 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/card.tsx
+2025-10-01 06:25:13,323 - Knowledge - INFO - persist search terms embedding for src/components/ui/card.tsx
+2025-10-01 06:25:13,441 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx from ingest queue
+2025-10-01 06:25:13,590 - Knowledge - INFO - Thread kw28 - File page.tsx - Remaining files in queue: 11
+2025-10-01 06:25:13,693 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:25:13,869 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:25:13,953 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:25:14,134 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:25:14,253 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:14,378 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:14,507 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/page.tsx
+2025-10-01 06:25:14,818 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md from ingest queue
+2025-10-01 06:25:14,910 - Knowledge - INFO - Thread kw28 - File blueprint.md - Remaining files in queue: 10
+2025-10-01 06:25:14,997 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:25:15,104 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:25:15,226 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:25:15,311 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:25:15,405 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:15,513 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:15,640 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/docs/blueprint.md
+2025-10-01 06:25:16,053 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json from ingest queue
+2025-10-01 06:25:16,118 - Knowledge - INFO - Thread kw28 - File components.json - Remaining files in queue: 9
+2025-10-01 06:25:16,252 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:25:16,372 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:25:16,468 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:25:16,559 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:25:16,672 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:16,806 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:16,959 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/components.json
+2025-10-01 06:25:17,320 - Knowledge - INFO - worker kw28 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts from ingest queue
+2025-10-01 06:25:17,432 - Knowledge - INFO - Thread kw28 - File next.config.ts - Remaining files in queue: 8
+2025-10-01 06:25:17,533 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:25:17,568 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:25:17,858 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:25:17,960 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:18,039 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:18,132 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dropdown-menu.tsx
+2025-10-01 06:25:18,866 - Knowledge - INFO - persist search terms embedding for src/components/ui/dropdown-menu.tsx
+2025-10-01 06:25:18,959 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md from ingest queue
+2025-10-01 06:25:19,033 - Knowledge - INFO - Thread kw1 - File README.md - Remaining files in queue: 7
+2025-10-01 06:25:19,138 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:25:19,276 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:25:19,403 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:25:19,539 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:25:19,665 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:19,784 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:19,868 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/README.md
+2025-10-01 06:25:20,272 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json from ingest queue
+2025-10-01 06:25:20,366 - Knowledge - INFO - Thread kw1 - File placeholder-images.json - Remaining files in queue: 6
+2025-10-01 06:25:20,486 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:25:20,684 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:25:20,789 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:25:20,803 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:25:20,873 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:25:21,049 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:25:21,102 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:21,210 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:21,341 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:21,428 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:21,462 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:25:21,548 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/placeholder-images.json
+2025-10-01 06:25:21,658 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/separator.tsx
+2025-10-01 06:25:21,798 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:25:22,949 - Knowledge - INFO - persist search terms embedding for src/components/ui/separator.tsx
+2025-10-01 06:25:23,079 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json from ingest queue
+2025-10-01 06:25:23,089 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:23,271 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:23,166 - Knowledge - INFO - Thread kw1 - File package.json - Remaining files in queue: 4
+2025-10-01 06:25:23,099 - Knowledge - INFO - worker kw22 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx from ingest queue
+2025-10-01 06:25:23,364 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/scroll-area.tsx
+2025-10-01 06:25:23,476 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:25:23,596 - Knowledge - INFO - Thread kw22 - File footer.tsx - Remaining files in queue: 4
+2025-10-01 06:25:23,862 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:25:23,935 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:25:24,059 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:25:24,261 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:25:24,340 - Knowledge - INFO - persist search terms embedding for src/components/ui/scroll-area.tsx
+2025-10-01 06:25:24,486 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:24,486 - Knowledge - INFO - worker kw15 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs from ingest queue
+2025-10-01 06:25:24,600 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:24,713 - Knowledge - INFO - Thread kw15 - File postcss.config.mjs - Remaining files in queue: 3
+2025-10-01 06:25:24,771 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:25:24,816 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/package.json
+2025-10-01 06:25:24,916 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:25:25,137 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:25:25,288 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:25:25,379 - Knowledge - INFO - worker kw1 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json from ingest queue
+2025-10-01 06:25:25,404 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:25,688 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:25,583 - Knowledge - INFO - Thread kw1 - File tsconfig.json - Remaining files in queue: 2
+2025-10-01 06:25:25,496 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:25:25,828 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/progress.tsx
+2025-10-01 06:25:25,966 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:25:26,057 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:25:26,336 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:25:26,523 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:25:26,639 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:25:26,921 - Knowledge - INFO - persist search terms embedding for src/components/ui/progress.tsx
+2025-10-01 06:25:27,062 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:27,065 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:27,069 - Knowledge - INFO - worker kw3 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml from ingest queue
+2025-10-01 06:25:27,142 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:27,265 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:27,368 - Knowledge - INFO - Thread kw3 - File apphosting.yaml - Remaining files in queue: 1
+2025-10-01 06:25:27,458 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/postcss.config.mjs
+2025-10-01 06:25:27,556 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tsconfig.json
+2025-10-01 06:25:27,663 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:25:28,013 - Knowledge - INFO - Fast-track processing for simple file: /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:25:28,018 - Knowledge - INFO - worker kw15 pull /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts from ingest queue
+2025-10-01 06:25:28,127 - Knowledge - INFO - done fast ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:25:28,215 - Knowledge - INFO - Thread kw15 - File tailwind.config.ts - Remaining files in queue: 0
+2025-10-01 06:25:28,325 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:25:28,453 - Knowledge - INFO - start ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:25:28,563 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:28,780 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:28,880 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/apphosting.yaml
+2025-10-01 06:25:31,578 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:25:31,773 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:25:31,885 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:31,972 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:32,083 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/input.tsx
+2025-10-01 06:25:32,719 - Knowledge - INFO - persist search terms embedding for src/components/ui/input.tsx
+2025-10-01 06:25:32,779 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:25:33,002 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:25:33,104 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:33,210 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:33,324 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/lib/data.ts
+2025-10-01 06:25:37,984 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx
+2025-10-01 06:25:38,169 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/sidebar.tsx
+2025-10-01 06:25:38,284 - Knowledge - ERROR - Exception servicing ingest queue 'search-terms'
+2025-10-01 06:25:39,792 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:25:39,933 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:25:40,036 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:40,146 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:40,232 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/next.config.ts
+2025-10-01 06:25:40,904 - Knowledge - INFO - persist search terms embedding for next.config.ts
+2025-10-01 06:25:41,115 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:25:41,154 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:25:41,285 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:25:41,393 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:25:41,509 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:41,606 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:41,618 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:41,828 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/textarea.tsx
+2025-10-01 06:25:41,731 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:42,008 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/tabs.tsx
+2025-10-01 06:25:42,539 - Knowledge - INFO - persist search terms embedding for src/components/ui/textarea.tsx
+2025-10-01 06:25:42,910 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:25:42,997 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:25:43,224 - Knowledge - INFO - persist search terms embedding for src/components/ui/tabs.tsx
+2025-10-01 06:25:43,385 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:25:43,425 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:43,636 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:43,750 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/globals.css
+2025-10-01 06:25:43,640 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:25:43,648 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:25:43,539 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:25:44,014 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:25:44,099 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:25:44,317 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:25:44,459 - Knowledge - INFO - persist search terms embedding for src/app/globals.css
+2025-10-01 06:25:44,724 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:25:44,777 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:44,778 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:44,809 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:44,858 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:44,968 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:44,978 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:25:45,088 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:45,194 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:45,282 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:45,373 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/toaster.tsx
+2025-10-01 06:25:45,521 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:25:45,532 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:25:45,565 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/carousel.tsx
+2025-10-01 06:25:45,635 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:25:45,669 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/button.tsx
+2025-10-01 06:25:45,750 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/logo.tsx
+2025-10-01 06:25:45,986 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:25:46,320 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:25:46,421 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:25:46,639 - Knowledge - INFO - persist search terms embedding for src/components/ui/toaster.tsx
+2025-10-01 06:25:46,775 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:25:47,274 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:25:47,436 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:25:47,467 - Knowledge - INFO - persist search terms embedding for src/components/ui/carousel.tsx
+2025-10-01 06:25:47,613 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:25:47,833 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:25:47,885 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:25:48,105 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:25:48,128 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:25:48,324 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:25:48,394 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:25:48,426 - Knowledge - INFO - persist search terms embedding for src/components/logo.tsx
+2025-10-01 06:25:48,478 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:25:48,639 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:48,641 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:48,658 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:48,668 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:25:48,815 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:25:48,829 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:48,840 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:25:48,957 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:48,988 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:25:49,067 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:49,194 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:25:49,209 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:25:49,279 - Knowledge - INFO - persist search terms embedding for src/components/ui/button.tsx
+2025-10-01 06:25:49,284 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:25:49,352 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/testimonials/page.tsx
+2025-10-01 06:25:49,432 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:25:49,563 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/tailwind.config.ts
+2025-10-01 06:25:49,597 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:25:49,758 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:25:49,846 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/calendar.tsx
+2025-10-01 06:25:49,999 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:25:50,060 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:25:50,200 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,205 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,219 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,220 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,269 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,346 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,413 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:50,596 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:25:51,204 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:25:51,210 - Knowledge - INFO - persist search terms embedding for src/app/testimonials/page.tsx
+2025-10-01 06:25:51,312 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,426 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,555 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,557 - Knowledge - INFO - done ingest for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:25:51,640 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,733 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,834 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:51,941 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:52,231 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:52,231 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:53,173 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:52,231 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:52,340 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/chart.tsx
+2025-10-01 06:25:52,420 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/layout.tsx
+2025-10-01 06:25:52,492 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/select.tsx
+2025-10-01 06:25:52,582 - Knowledge - INFO - persist search terms embedding for tailwind.config.ts
+2025-10-01 06:25:52,614 - Knowledge - INFO - process ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:25:52,698 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/contact/page.tsx
+2025-10-01 06:25:52,775 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/switch.tsx
+2025-10-01 06:25:52,889 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/dialog.tsx
+2025-10-01 06:25:53,004 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/about/page.tsx
+2025-10-01 06:25:53,091 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:52,231 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:54,319 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:53,372 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:53,746 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:54,075 - Knowledge - INFO - persist search terms embedding for src/components/ui/chart.tsx
+2025-10-01 06:25:54,240 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/app/careers/page.tsx
+2025-10-01 06:25:53,259 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/footer.tsx
+2025-10-01 06:25:54,417 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/layout/header.tsx
+2025-10-01 06:25:54,525 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/form.tsx
+2025-10-01 06:25:54,597 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:55,019 - Knowledge - INFO - persist search terms embedding for src/app/layout.tsx
+2025-10-01 06:25:55,081 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/table.tsx
+2025-10-01 06:25:55,513 - Knowledge - INFO - persist search terms embedding for src/components/ui/select.tsx
+2025-10-01 06:25:55,956 - Knowledge - INFO - persist search terms embedding for src/components/ui/calendar.tsx
+2025-10-01 06:25:56,034 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:56,036 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/connect-webpage-128462.git:kavia-main
+2025-10-01 06:25:56,105 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:56,184 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7f39c284e590>
+2025-10-01 06:25:56,286 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/accordion.tsx
+2025-10-01 06:25:56,359 - Knowledge - INFO - persist ingested knowledge for /app/data/T0015/128462/b9211wm/connect-webpage-128462/src/components/ui/menubar.tsx
+2025-10-01 06:25:56,385 - Knowledge - INFO - persist search terms embedding for src/components/ui/switch.tsx
+2025-10-01 06:25:56,947 - Knowledge - INFO - persist search terms embedding for src/components/ui/dialog.tsx
+2025-10-01 06:25:57,388 - Knowledge - INFO - persist search terms embedding for src/app/about/page.tsx
+2025-10-01 06:25:57,750 - Knowledge - INFO - persist search terms embedding for src/app/careers/page.tsx
+2025-10-01 06:25:58,167 - Knowledge - INFO - persist search terms embedding for src/components/ui/form.tsx
+2025-10-01 06:25:58,583 - Knowledge - INFO - persist search terms embedding for src/components/ui/table.tsx
+2025-10-01 06:25:58,963 - Knowledge - INFO - persist search terms embedding for src/app/contact/page.tsx
+2025-10-01 06:25:59,359 - Knowledge - INFO - persist search terms embedding for src/components/ui/accordion.tsx
+2025-10-01 06:25:59,748 - Knowledge - INFO - persist search terms embedding for src/components/ui/menubar.tsx
+2025-10-01 06:26:00,169 - Knowledge - INFO - persist search terms embedding for src/components/layout/footer.tsx
+2025-10-01 06:26:00,581 - Knowledge - INFO - persist search terms embedding for src/components/layout/header.tsx
+2025-10-01 06:26:00,669 - Knowledge - INFO - Knowledge creation complete
+2025-10-01 06:26:00,745 - Knowledge - INFO - Updating org costs, total cost: 0.018656599999999995
+2025-10-01 06:26:02,093 - Knowledge - INFO - Saving knowledge to Redis...
+2025-10-01 06:26:02,185 - Knowledge - INFO - Knowledge saved to Redis successfully
